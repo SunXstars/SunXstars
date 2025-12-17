@@ -1,16 +1,44 @@
-## Hi there 👋
+## ' '  I'm just glowing. I'm not graduating at the top of my class. , ,  
 
-<!--
-**SunXstars/SunXstars** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="1200" height="401" alt="image" src="https://github.com/user-attachments/assets/f0039961-3e41-4262-80ef-8e38fc7ecad0" /> 
 
-Here are some ideas to get you started:
+If you recognize my name reference I LOVE YOU  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![nicky-ricky-dicky-dawn-freak-out](https://github.com/user-attachments/assets/4cf405ba-f83a-4af3-9d85-3f8990e5646f)
+
+ 
+![81708b40](https://github.com/user-attachments/assets/ed7c9f81-006a-4be4-9901-aa65dd3fe8b7)
+
+
+Hello there ! as you can guess i go by will here. . .  i will do f4f since this IS basically a spam account i GUESS... anywayys guys peace out. . 
+
+
+![f30bb0f1](https://github.com/user-attachments/assets/1add153c-3e57-45fc-8386-bb654ce08768) shoutout to these guys (dont beat me up ok?ok)
+
+
+
+
+
+ . 
+![668c399e](https://github.com/user-attachments/assets/eac5f216-86b6-47b2-9375-ebf280cdd841)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+. 
+ ~ made by ryuzaki
+![9327363b](https://github.com/user-attachments/assets/4743a299-9de1-4f97-8e9f-7f79f968ff89)
