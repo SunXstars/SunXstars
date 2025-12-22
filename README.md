@@ -1,5 +1,5 @@
 ## ' '  I'm just glowing. I'm not graduating at the top of my class. , ,  
-
+  [STRAW PLZ CLICK!!](https://solarmoon0.straw.page)
 <img width="1200" height="401" alt="image" src="https://github.com/user-attachments/assets/f0039961-3e41-4262-80ef-8e38fc7ecad0" /> 
 
 If you recognize my name reference I LOVE YOU  
